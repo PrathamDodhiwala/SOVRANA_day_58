@@ -1,0 +1,2 @@
+economy_id,paths,seed,prob_funding_gap,prob_external_gap,prob_reserve_depletion,prob_stable_y20,prob_debt_above_100_y5,debt_gdp_y5_p95,debt_gdp_y5_es95,debt_gdp_y5_median
+SOV03,30000,58058,0.7914,0.000166666666667,0.000166666666667,0,0.2961,1.26937907961,1.37979959602,0.885752055734

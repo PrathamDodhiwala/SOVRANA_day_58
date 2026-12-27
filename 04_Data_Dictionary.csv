@@ -1,0 +1,511 @@
+dataset,field,unit,dtype,description,source
+base_projections.csv,economy_id,identifier,object,economy id,calculated output
+base_projections.csv,scenario_id,identifier,object,scenario id,calculated output
+base_projections.csv,year,calendar year,int64,year,calculated output
+base_projections.csv,gdp,LCU bn,float64,gdp,calculated output
+base_projections.csv,real_gdp,LCU bn,float64,real gdp,calculated output
+base_projections.csv,real_growth,decimal rate / ratio,float64,real growth,calculated output
+base_projections.csv,inflation,decimal rate / ratio,float64,inflation,calculated output
+base_projections.csv,nominal_growth,decimal rate / ratio,float64,nominal growth,calculated output
+base_projections.csv,output_gap,decimal rate / ratio,float64,output gap,calculated output
+base_projections.csv,unemployment,decimal rate / ratio,float64,unemployment,calculated output
+base_projections.csv,policy_rate,decimal rate / ratio,float64,policy rate,calculated output
+base_projections.csv,fx,LCU per RCU,float64,fx,calculated output
+base_projections.csv,fx_depreciation,decimal rate / ratio,float64,fx depreciation,calculated output
+base_projections.csv,revenue,LCU bn,float64,revenue,calculated output
+base_projections.csv,direct_tax,LCU bn,float64,direct tax,calculated output
+base_projections.csv,indirect_tax,LCU bn,float64,indirect tax,calculated output
+base_projections.csv,non_tax,LCU bn,float64,non tax,calculated output
+base_projections.csv,primary_spend,LCU bn,float64,primary spend,calculated output
+base_projections.csv,subsidies,LCU bn,float64,subsidies,calculated output
+base_projections.csv,social,LCU bn,float64,social,calculated output
+base_projections.csv,infrastructure,LCU bn,float64,infrastructure,calculated output
+base_projections.csv,defence,LCU bn,float64,defence,calculated output
+base_projections.csv,health,LCU bn,float64,health,calculated output
+base_projections.csv,education,LCU bn,float64,education,calculated output
+base_projections.csv,other_spend,LCU bn,float64,other spend,calculated output
+base_projections.csv,primary_balance,LCU bn,float64,primary balance,calculated output
+base_projections.csv,primary_balance_gdp,decimal rate / ratio,float64,primary balance gdp,calculated output
+base_projections.csv,cyclically_adjusted_pb,decimal rate / ratio,float64,cyclically adjusted pb,calculated output
+base_projections.csv,open_dom,LCU bn,float64,open dom,calculated output
+base_projections.csv,open_fx,LCU bn,float64,open fx,calculated output
+base_projections.csv,fx_revaluation,LCU bn,float64,fx revaluation,calculated output
+base_projections.csv,dom_cost,decimal rate / ratio,float64,dom cost,calculated output
+base_projections.csv,fx_cost,decimal rate / ratio,float64,fx cost,calculated output
+base_projections.csv,market_dom_rate,decimal rate / ratio,float64,market dom rate,calculated output
+base_projections.csv,market_fx_rate,decimal rate / ratio,float64,market fx rate,calculated output
+base_projections.csv,interest,LCU bn,float64,interest,calculated output
+base_projections.csv,overall_deficit,LCU bn,float64,overall deficit,calculated output
+base_projections.csv,deficit_gdp,decimal rate / ratio,float64,deficit gdp,calculated output
+base_projections.csv,crystallised,LCU bn,int64,crystallised,calculated output
+base_projections.csv,other_sfa,LCU bn,float64,other sfa,calculated output
+base_projections.csv,cash_sfa,LCU bn,float64,cash sfa,calculated output
+base_projections.csv,dom_maturity,LCU bn,float64,dom maturity,calculated output
+base_projections.csv,fx_maturity,LCU bn,float64,fx maturity,calculated output
+base_projections.csv,maturity,LCU bn,float64,maturity,calculated output
+base_projections.csv,gfn,LCU bn,float64,gfn,calculated output
+base_projections.csv,gfn_gdp,decimal rate / ratio,float64,gfn gdp,calculated output
+base_projections.csv,market_funding,LCU bn,float64,market funding,calculated output
+base_projections.csv,funding_gap,LCU bn,int64,funding gap,calculated output
+base_projections.csv,new_dom,LCU bn,float64,new dom,calculated output
+base_projections.csv,new_fx,LCU bn,float64,new fx,calculated output
+base_projections.csv,surplus_cash,LCU bn,int64,surplus cash,calculated output
+base_projections.csv,dom_debt,LCU bn,float64,dom debt,calculated output
+base_projections.csv,fx_debt,LCU bn,float64,fx debt,calculated output
+base_projections.csv,gross_debt,LCU bn,float64,gross debt,calculated output
+base_projections.csv,liquid,LCU bn,int64,liquid,calculated output
+base_projections.csv,net_debt,LCU bn,float64,net debt,calculated output
+base_projections.csv,debt_gdp,decimal rate / ratio,float64,debt gdp,calculated output
+base_projections.csv,net_debt_gdp,decimal rate / ratio,float64,net debt gdp,calculated output
+base_projections.csv,interest_revenue,decimal rate / ratio,float64,interest revenue,calculated output
+base_projections.csv,interest_growth_diff,decimal rate / ratio,float64,interest growth diff,calculated output
+base_projections.csv,stabilising_pb_gdp,decimal rate / ratio,float64,stabilising pb gdp,calculated output
+base_projections.csv,primary_adjustment_gap,decimal rate / ratio,float64,primary adjustment gap,calculated output
+base_projections.csv,ca,LCU bn,float64,ca,calculated output
+base_projections.csv,ca_gdp,decimal rate / ratio,float64,ca gdp,calculated output
+base_projections.csv,imports,LCU bn,float64,imports,calculated output
+base_projections.csv,private_capital_rcu,RCU bn,float64,private capital rcu,calculated output
+base_projections.csv,gov_financial_flow_rcu,RCU bn,float64,gov financial flow rcu,calculated output
+base_projections.csv,reserves,RCU bn,float64,reserves,calculated output
+base_projections.csv,reserve_open,RCU bn,float64,reserve open,calculated output
+base_projections.csv,external_gap_rcu,RCU bn,int64,external gap rcu,calculated output
+base_projections.csv,external_debt_rcu,RCU bn,float64,external debt rcu,calculated output
+base_projections.csv,short_external_rcu,RCU bn,float64,short external rcu,calculated output
+base_projections.csv,reserve_to_short_debt,multiple,float64,reserve to short debt,calculated output
+base_projections.csv,import_months,months,float64,import months,calculated output
+base_projections.csv,debt_score,0–1 component; risk_score 0–100,float64,debt score,calculated output
+base_projections.csv,afford_score,0–1 component; risk_score 0–100,float64,afford score,calculated output
+base_projections.csv,refi_score,0–1 component; risk_score 0–100,float64,refi score,calculated output
+base_projections.csv,liquidity_score,0–1 component; risk_score 0–100,int64,liquidity score,calculated output
+base_projections.csv,macro_score,0–1 component; risk_score 0–100,int64,macro score,calculated output
+base_projections.csv,contingent_score,0–1 component; risk_score 0–100,float64,contingent score,calculated output
+base_projections.csv,risk_score,0–100,float64,risk score,calculated output
+base_projections.csv,stock_flow_residual,LCU bn,float64,stock flow residual,calculated output
+base_projections.csv,financing_residual,LCU bn,int64,financing residual,calculated output
+base_projections.csv,bop_residual,RCU bn,int64,bop residual,calculated output
+bond_maturities.csv,economy_id,identifier,object,economy id,calculated output
+bond_maturities.csv,maturity_year,calendar year,int64,maturity year,calculated output
+bond_maturities.csv,face_lcu,LCU bn,float64,face lcu,calculated output
+bond_maturities.csv,foreign_face_lcu,LCU bn,float64,foreign face lcu,calculated output
+bond_portfolio.csv,economy_id,identifier,object,economy id,calculated output
+bond_portfolio.csv,face_lcu,LCU bn,float64,face lcu,calculated output
+bond_portfolio.csv,market_value_lcu,LCU bn,float64,market value lcu,calculated output
+bond_portfolio.csv,wam,years,float64,wam,calculated output
+bond_portfolio.csv,borrowing_cost,decimal rate / ratio,float64,borrowing cost,calculated output
+bond_portfolio.csv,modified_duration,years,float64,modified duration,calculated output
+bond_portfolio.csv,convexity,years squared,float64,convexity,calculated output
+bond_portfolio.csv,fx_share,decimal rate / ratio,float64,fx share,calculated output
+bond_portfolio.csv,floating_share,decimal rate / ratio,float64,floating share,calculated output
+bond_portfolio.csv,maturing_1y,LCU bn,float64,maturing 1y,calculated output
+bond_portfolio.csv,annual_coupon_lcu,LCU bn,float64,annual coupon lcu,calculated output
+bond_repricing.csv,bond_id,identifier,object,bond id,calculated output
+bond_repricing.csv,economy_id,identifier,object,economy id,calculated output
+bond_repricing.csv,scenario,text / category,object,scenario,calculated output
+bond_repricing.csv,base_price_bn,denomination bn,float64,base price bn,calculated output
+bond_repricing.csv,stressed_price_bn,denomination bn,float64,stressed price bn,calculated output
+bond_repricing.csv,price_change_lcu,LCU bn,float64,price change lcu,calculated output
+bond_repricing.csv,stressed_yield,decimal rate / ratio,float64,stressed yield,calculated output
+bond_universe.csv,bond_id,identifier,object,bond id,calculated output
+bond_universe.csv,economy_id,identifier,object,economy id,calculated output
+bond_universe.csv,denomination,text / category,object,denomination,calculated output
+bond_universe.csv,instrument,text / category,object,instrument,calculated output
+bond_universe.csv,tenor,years,float64,tenor,calculated output
+bond_universe.csv,maturity_year,calendar year,int64,maturity year,calculated output
+bond_universe.csv,face_bn,denomination bn,float64,face bn,calculated output
+bond_universe.csv,face_lcu,LCU bn,float64,face lcu,calculated output
+bond_universe.csv,coupon,decimal rate / ratio,float64,coupon,calculated output
+bond_universe.csv,reference_rate,decimal rate / ratio,float64,reference rate,calculated output
+bond_universe.csv,float_spread,decimal rate / ratio,float64,float spread,calculated output
+bond_universe.csv,expected_inflation,decimal rate / ratio,float64,expected inflation,calculated output
+bond_universe.csv,yield_rate,decimal rate / ratio,float64,yield rate,calculated output
+bond_universe.csv,effective_cost,decimal rate / ratio,float64,effective cost,calculated output
+bond_universe.csv,price_bn,denomination bn,float64,price bn,calculated output
+bond_universe.csv,price_lcu,LCU bn,float64,price lcu,calculated output
+bond_universe.csv,modified_duration,years,float64,modified duration,calculated output
+bond_universe.csv,convexity,years squared,float64,convexity,calculated output
+bond_universe.csv,dv01_bn,denomination bn,float64,dv01 bn,calculated output
+bond_universe.csv,annual_coupon_lcu,LCU bn,float64,annual coupon lcu,calculated output
+contingent_exposures.csv,economy_id,identifier,object,economy id,synthetic input
+contingent_exposures.csv,category,text / category,object,category,synthetic input
+contingent_exposures.csv,exposure_gdp,decimal rate / ratio,float64,exposure gdp,synthetic input
+contingent_exposures.csv,recognised_debt,LCU bn (zero opening recognised amount),int64,recognised debt,synthetic input
+contingent_exposures.csv,crystallisation_base,decimal fraction,int64,crystallisation base,synthetic input
+curve_parameters.csv,economy_id,identifier,object,economy id,synthetic input
+curve_parameters.csv,denomination,text / category,object,denomination,synthetic input
+curve_parameters.csv,beta0,decimal,float64,beta0,synthetic input
+curve_parameters.csv,beta1,decimal,float64,beta1,synthetic input
+curve_parameters.csv,beta2,decimal,float64,beta2,synthetic input
+curve_parameters.csv,tau,years,float64,tau,synthetic input
+curve_parameters.csv,credit_spread,decimal rate / ratio,float64,credit spread,synthetic input
+debt_optimization_grid.csv,economy_id,identifier,object,economy id,calculated output
+debt_optimization_grid.csv,tenor,years,int64,tenor,calculated output
+debt_optimization_grid.csv,new_fx_share,decimal rate / ratio,float64,new fx share,calculated output
+debt_optimization_grid.csv,floating_share,decimal rate / ratio,float64,floating share,calculated output
+debt_optimization_grid.csv,mean_interest_gdp,decimal rate / ratio,float64,mean interest gdp,calculated output
+debt_optimization_grid.csv,peak_gfn_gdp,decimal rate / ratio,float64,peak gfn gdp,calculated output
+debt_optimization_grid.csv,terminal_fx_share,decimal rate / ratio,float64,terminal fx share,calculated output
+debt_optimization_grid.csv,stress_gap_gdp,decimal rate / ratio,float64,stress gap gdp,calculated output
+debt_optimization_grid.csv,objective,dimensionless objective (see methodology),float64,objective,calculated output
+debt_optimization_grid.csv,feasible,0/1 Boolean,int64,feasible,calculated output
+economy_inputs.csv,economy_id,identifier,object,economy id,synthetic input
+economy_inputs.csv,economy,text / category,object,economy,synthetic input
+economy_inputs.csv,profile,text / category,object,profile,synthetic input
+economy_inputs.csv,currency,text / category,object,currency,synthetic input
+economy_inputs.csv,reserve_currency,text / category,object,reserve currency,synthetic input
+economy_inputs.csv,potential_growth,decimal rate / ratio,float64,potential growth,synthetic input
+economy_inputs.csv,inflation_target,decimal rate / ratio,float64,inflation target,synthetic input
+economy_inputs.csv,revenue_ratio,decimal rate / ratio,float64,revenue ratio,synthetic input
+economy_inputs.csv,primary_spend_ratio,decimal rate / ratio,float64,primary spend ratio,synthetic input
+economy_inputs.csv,initial_debt_ratio,decimal rate / ratio,float64,initial debt ratio,synthetic input
+economy_inputs.csv,target_fx_share,decimal rate / ratio,float64,target fx share,synthetic input
+economy_inputs.csv,policy_rate,decimal rate / ratio,float64,policy rate,synthetic input
+economy_inputs.csv,import_ratio,decimal rate / ratio,float64,import ratio,synthetic input
+economy_inputs.csv,commodity_exposure,decimal rate / ratio,float64,commodity exposure,synthetic input
+economy_inputs.csv,ca_ratio,decimal rate / ratio,float64,ca ratio,synthetic input
+economy_inputs.csv,liquid_asset_ratio,decimal rate / ratio,float64,liquid asset ratio,synthetic input
+economy_inputs.csv,initial_gdp,LCU bn,int64,initial gdp,synthetic input
+economy_inputs.csv,initial_fx,LCU per RCU,float64,initial fx,synthetic input
+economy_inputs.csv,initial_reserve_ratio,decimal rate / ratio,float64,initial reserve ratio,synthetic input
+economy_inputs.csv,potential_unemployment,decimal rate / ratio,float64,potential unemployment,synthetic input
+economy_inputs.csv,tax_gap_sensitivity,decimal rate / ratio,float64,tax gap sensitivity,synthetic input
+economy_inputs.csv,fiscal_multiplier,decimal rate / ratio,float64,fiscal multiplier,synthetic input
+economy_inputs.csv,base_fx_dep,decimal rate / ratio,float64,base fx dep,synthetic input
+economy_inputs.csv,dom_tenor,years,float64,dom tenor,synthetic input
+economy_inputs.csv,fx_tenor,years,float64,fx tenor,synthetic input
+economy_inputs.csv,dom_coupon,decimal rate / ratio,float64,dom coupon,synthetic input
+economy_inputs.csv,fx_coupon,decimal rate / ratio,float64,fx coupon,synthetic input
+economy_inputs.csv,dom_float,decimal rate / ratio,float64,dom float,synthetic input
+economy_inputs.csv,fx_float,decimal rate / ratio,float64,fx float,synthetic input
+economy_inputs.csv,new_fx_share,decimal rate / ratio,float64,new fx share,synthetic input
+economy_inputs.csv,market_capacity,LCU bn unless described in methodology,int64,market capacity,synthetic input
+economy_inputs.csv,private_ext_ratio,decimal rate / ratio,float64,private ext ratio,synthetic input
+economy_inputs.csv,private_st_share,decimal rate / ratio,float64,private st share,synthetic input
+economy_inputs.csv,private_capital_ratio,decimal rate / ratio,float64,private capital ratio,synthetic input
+economy_inputs.csv,other_sfa_ratio,decimal rate / ratio,float64,other sfa ratio,synthetic input
+economy_inputs.csv,contingent_ratio,decimal rate / ratio,float64,contingent ratio,synthetic input
+fiscal_optimization_grid.csv,economy_id,identifier,object,economy id,calculated output
+fiscal_optimization_grid.csv,tax_adjust,decimal rate / ratio,float64,tax adjust,calculated output
+fiscal_optimization_grid.csv,spend_adjust,decimal rate / ratio,float64,spend adjust,calculated output
+fiscal_optimization_grid.csv,total_adjust,decimal rate / ratio,float64,total adjust,calculated output
+fiscal_optimization_grid.csv,terminal_debt_gdp,decimal rate / ratio,float64,terminal debt gdp,calculated output
+fiscal_optimization_grid.csv,terminal_growth,decimal rate / ratio,float64,terminal growth,calculated output
+fiscal_optimization_grid.csv,stable,0/1 Boolean,int64,stable,calculated output
+fiscal_optimization_grid.csv,feasible,0/1 Boolean,int64,feasible,calculated output
+fiscal_optimization_grid.csv,objective,dimensionless objective (see methodology),float64,objective,calculated output
+historical_macro.csv,economy_id,identifier,object,economy id,calculated output
+historical_macro.csv,year,calendar year,int64,year,calculated output
+historical_macro.csv,gdp,LCU bn,float64,gdp,calculated output
+historical_macro.csv,real_gdp,LCU bn,float64,real gdp,calculated output
+historical_macro.csv,real_growth,decimal rate / ratio,float64,real growth,calculated output
+historical_macro.csv,inflation,decimal rate / ratio,float64,inflation,calculated output
+historical_macro.csv,nominal_growth,decimal rate / ratio,float64,nominal growth,calculated output
+historical_macro.csv,output_gap,decimal rate / ratio,float64,output gap,calculated output
+historical_macro.csv,unemployment,decimal rate / ratio,float64,unemployment,calculated output
+historical_macro.csv,policy_rate,decimal rate / ratio,float64,policy rate,calculated output
+historical_macro.csv,fx,LCU per RCU,float64,fx,calculated output
+historical_macro.csv,fx_depreciation,decimal rate / ratio,float64,fx depreciation,calculated output
+historical_macro.csv,revenue,LCU bn,float64,revenue,calculated output
+historical_macro.csv,direct_tax,LCU bn,float64,direct tax,calculated output
+historical_macro.csv,indirect_tax,LCU bn,float64,indirect tax,calculated output
+historical_macro.csv,non_tax,LCU bn,float64,non tax,calculated output
+historical_macro.csv,primary_spend,LCU bn,float64,primary spend,calculated output
+historical_macro.csv,subsidies,LCU bn,float64,subsidies,calculated output
+historical_macro.csv,social,LCU bn,float64,social,calculated output
+historical_macro.csv,infrastructure,LCU bn,float64,infrastructure,calculated output
+historical_macro.csv,defence,LCU bn,float64,defence,calculated output
+historical_macro.csv,health,LCU bn,float64,health,calculated output
+historical_macro.csv,education,LCU bn,float64,education,calculated output
+historical_macro.csv,other_spend,LCU bn,float64,other spend,calculated output
+historical_macro.csv,primary_balance,LCU bn,float64,primary balance,calculated output
+historical_macro.csv,primary_balance_gdp,decimal rate / ratio,float64,primary balance gdp,calculated output
+historical_macro.csv,cyclically_adjusted_pb,decimal rate / ratio,float64,cyclically adjusted pb,calculated output
+historical_macro.csv,open_dom,LCU bn,float64,open dom,calculated output
+historical_macro.csv,open_fx,LCU bn,float64,open fx,calculated output
+historical_macro.csv,fx_revaluation,LCU bn,float64,fx revaluation,calculated output
+historical_macro.csv,dom_cost,decimal rate / ratio,float64,dom cost,calculated output
+historical_macro.csv,fx_cost,decimal rate / ratio,float64,fx cost,calculated output
+historical_macro.csv,market_dom_rate,decimal rate / ratio,float64,market dom rate,calculated output
+historical_macro.csv,market_fx_rate,decimal rate / ratio,float64,market fx rate,calculated output
+historical_macro.csv,interest,LCU bn,float64,interest,calculated output
+historical_macro.csv,overall_deficit,LCU bn,float64,overall deficit,calculated output
+historical_macro.csv,deficit_gdp,decimal rate / ratio,float64,deficit gdp,calculated output
+historical_macro.csv,crystallised,LCU bn,int64,crystallised,calculated output
+historical_macro.csv,other_sfa,LCU bn,float64,other sfa,calculated output
+historical_macro.csv,cash_sfa,LCU bn,float64,cash sfa,calculated output
+historical_macro.csv,dom_maturity,LCU bn,float64,dom maturity,calculated output
+historical_macro.csv,fx_maturity,LCU bn,float64,fx maturity,calculated output
+historical_macro.csv,maturity,LCU bn,float64,maturity,calculated output
+historical_macro.csv,gfn,LCU bn,float64,gfn,calculated output
+historical_macro.csv,gfn_gdp,decimal rate / ratio,float64,gfn gdp,calculated output
+historical_macro.csv,market_funding,LCU bn,float64,market funding,calculated output
+historical_macro.csv,funding_gap,LCU bn,int64,funding gap,calculated output
+historical_macro.csv,new_dom,LCU bn,float64,new dom,calculated output
+historical_macro.csv,new_fx,LCU bn,float64,new fx,calculated output
+historical_macro.csv,surplus_cash,LCU bn,int64,surplus cash,calculated output
+historical_macro.csv,dom_debt,LCU bn,float64,dom debt,calculated output
+historical_macro.csv,fx_debt,LCU bn,float64,fx debt,calculated output
+historical_macro.csv,gross_debt,LCU bn,float64,gross debt,calculated output
+historical_macro.csv,liquid,LCU bn,int64,liquid,calculated output
+historical_macro.csv,net_debt,LCU bn,float64,net debt,calculated output
+historical_macro.csv,debt_gdp,decimal rate / ratio,float64,debt gdp,calculated output
+historical_macro.csv,net_debt_gdp,decimal rate / ratio,float64,net debt gdp,calculated output
+historical_macro.csv,interest_revenue,decimal rate / ratio,float64,interest revenue,calculated output
+historical_macro.csv,interest_growth_diff,decimal rate / ratio,float64,interest growth diff,calculated output
+historical_macro.csv,stabilising_pb_gdp,decimal rate / ratio,float64,stabilising pb gdp,calculated output
+historical_macro.csv,primary_adjustment_gap,decimal rate / ratio,float64,primary adjustment gap,calculated output
+historical_macro.csv,ca,LCU bn,float64,ca,calculated output
+historical_macro.csv,ca_gdp,decimal rate / ratio,float64,ca gdp,calculated output
+historical_macro.csv,imports,LCU bn,float64,imports,calculated output
+historical_macro.csv,private_capital_rcu,RCU bn,float64,private capital rcu,calculated output
+historical_macro.csv,gov_financial_flow_rcu,RCU bn,float64,gov financial flow rcu,calculated output
+historical_macro.csv,reserves,RCU bn,float64,reserves,calculated output
+historical_macro.csv,reserve_open,RCU bn,float64,reserve open,calculated output
+historical_macro.csv,external_gap_rcu,RCU bn,int64,external gap rcu,calculated output
+historical_macro.csv,external_debt_rcu,RCU bn,float64,external debt rcu,calculated output
+historical_macro.csv,short_external_rcu,RCU bn,float64,short external rcu,calculated output
+historical_macro.csv,reserve_to_short_debt,multiple,float64,reserve to short debt,calculated output
+historical_macro.csv,import_months,months,float64,import months,calculated output
+historical_macro.csv,debt_score,0–1 component; risk_score 0–100,float64,debt score,calculated output
+historical_macro.csv,afford_score,0–1 component; risk_score 0–100,float64,afford score,calculated output
+historical_macro.csv,refi_score,0–1 component; risk_score 0–100,float64,refi score,calculated output
+historical_macro.csv,liquidity_score,0–1 component; risk_score 0–100,int64,liquidity score,calculated output
+historical_macro.csv,macro_score,0–1 component; risk_score 0–100,float64,macro score,calculated output
+historical_macro.csv,contingent_score,0–1 component; risk_score 0–100,float64,contingent score,calculated output
+historical_macro.csv,risk_score,0–100,float64,risk score,calculated output
+historical_macro.csv,stock_flow_residual,LCU bn,float64,stock flow residual,calculated output
+historical_macro.csv,financing_residual,LCU bn,int64,financing residual,calculated output
+historical_macro.csv,bop_residual,RCU bn,int64,bop residual,calculated output
+mc_correlation.csv,driver,text / category,object,driver,calculated output
+mc_correlation.csv,growth,Pearson correlation,float64,growth,calculated output
+mc_correlation.csv,inflation,Pearson correlation,float64,inflation,calculated output
+mc_correlation.csv,rate,Pearson correlation,float64,rate,calculated output
+mc_correlation.csv,fx,Pearson correlation,float64,fx,calculated output
+mc_correlation.csv,commodity,Pearson correlation,float64,commodity,calculated output
+mc_correlation.csv,revenue,Pearson correlation,float64,revenue,calculated output
+mc_correlation.csv,capital_flow,Pearson correlation,float64,capital flow,calculated output
+mc_fan.csv,economy_id,identifier,object,economy id,calculated output
+mc_fan.csv,year,calendar year,int64,year,calculated output
+mc_fan.csv,metric,text / category,object,metric,calculated output
+mc_fan.csv,p01,unit of metric,float64,p01,calculated output
+mc_fan.csv,p05,unit of metric,float64,p05,calculated output
+mc_fan.csv,p25,unit of metric,float64,p25,calculated output
+mc_fan.csv,p50,unit of metric,float64,p50,calculated output
+mc_fan.csv,p75,unit of metric,float64,p75,calculated output
+mc_fan.csv,p95,unit of metric,float64,p95,calculated output
+mc_fan.csv,p99,unit of metric,float64,p99,calculated output
+mc_fan.csv,mean,unit of metric,float64,mean,calculated output
+mc_paths.csv,path_id,identifier,int64,path id,calculated output
+mc_paths.csv,growth_shock,decimal rate / ratio,float64,growth shock,calculated output
+mc_paths.csv,inflation_shock,decimal rate / ratio,float64,inflation shock,calculated output
+mc_paths.csv,rate_shock,decimal rate / ratio,float64,rate shock,calculated output
+mc_paths.csv,fx_shock,decimal rate / ratio,float64,fx shock,calculated output
+mc_paths.csv,commodity_shock,decimal rate / ratio,float64,commodity shock,calculated output
+mc_paths.csv,revenue_shock,decimal rate / ratio,float64,revenue shock,calculated output
+mc_paths.csv,capital_flow_shock,decimal rate / ratio,float64,capital flow shock,calculated output
+mc_paths.csv,market_loss,decimal rate / ratio,float64,market loss,calculated output
+mc_paths.csv,crystal_fraction,decimal rate / ratio,float64,crystal fraction,calculated output
+mc_paths.csv,debt_gdp_y5,decimal rate / ratio,float64,debt gdp y5,calculated output
+mc_paths.csv,debt_gdp_y20,decimal rate / ratio,float64,debt gdp y20,calculated output
+mc_paths.csv,debt_gdp_peak,decimal rate / ratio,float64,debt gdp peak,calculated output
+mc_paths.csv,debt_gdp_min,decimal rate / ratio,float64,debt gdp min,calculated output
+mc_paths.csv,stable_y20,0/1 Boolean,int64,stable y20,calculated output
+mc_paths.csv,deficit_gdp_y5,decimal rate / ratio,float64,deficit gdp y5,calculated output
+mc_paths.csv,deficit_gdp_y20,decimal rate / ratio,float64,deficit gdp y20,calculated output
+mc_paths.csv,deficit_gdp_peak,decimal rate / ratio,float64,deficit gdp peak,calculated output
+mc_paths.csv,deficit_gdp_min,decimal rate / ratio,float64,deficit gdp min,calculated output
+mc_paths.csv,gfn_gdp_y5,decimal rate / ratio,float64,gfn gdp y5,calculated output
+mc_paths.csv,gfn_gdp_y20,decimal rate / ratio,float64,gfn gdp y20,calculated output
+mc_paths.csv,gfn_gdp_peak,decimal rate / ratio,float64,gfn gdp peak,calculated output
+mc_paths.csv,gfn_gdp_min,decimal rate / ratio,float64,gfn gdp min,calculated output
+mc_paths.csv,reserves_y5,RCU bn,float64,reserves y5,calculated output
+mc_paths.csv,reserves_y20,RCU bn,float64,reserves y20,calculated output
+mc_paths.csv,reserves_peak,RCU bn,float64,reserves peak,calculated output
+mc_paths.csv,reserves_min,RCU bn,float64,reserves min,calculated output
+mc_paths.csv,import_months_y5,months,float64,import months y5,calculated output
+mc_paths.csv,import_months_y20,months,float64,import months y20,calculated output
+mc_paths.csv,import_months_peak,months,float64,import months peak,calculated output
+mc_paths.csv,import_months_min,months,float64,import months min,calculated output
+mc_paths.csv,funding_gap_y5,LCU bn,float64,funding gap y5,calculated output
+mc_paths.csv,funding_gap_y20,LCU bn,float64,funding gap y20,calculated output
+mc_paths.csv,funding_gap_peak,LCU bn,float64,funding gap peak,calculated output
+mc_paths.csv,funding_gap_min,LCU bn,float64,funding gap min,calculated output
+mc_paths.csv,funding_gap_total,LCU bn,float64,funding gap total,calculated output
+mc_paths.csv,external_gap_rcu_y5,RCU bn,int64,external gap rcu y5,calculated output
+mc_paths.csv,external_gap_rcu_y20,RCU bn,int64,external gap rcu y20,calculated output
+mc_paths.csv,external_gap_rcu_peak,RCU bn,int64,external gap rcu peak,calculated output
+mc_paths.csv,external_gap_rcu_min,RCU bn,int64,external gap rcu min,calculated output
+mc_paths.csv,external_gap_rcu_total,RCU bn,int64,external gap rcu total,calculated output
+mc_paths.csv,primary_adjustment_gap_y5,decimal rate / ratio,float64,primary adjustment gap y5,calculated output
+mc_paths.csv,primary_adjustment_gap_y20,decimal rate / ratio,float64,primary adjustment gap y20,calculated output
+mc_paths.csv,primary_adjustment_gap_peak,decimal rate / ratio,float64,primary adjustment gap peak,calculated output
+mc_paths.csv,primary_adjustment_gap_min,decimal rate / ratio,float64,primary adjustment gap min,calculated output
+mc_summary.csv,economy_id,identifier,object,economy id,calculated output
+mc_summary.csv,paths,count / seed,int64,paths,calculated output
+mc_summary.csv,seed,count / seed,int64,seed,calculated output
+mc_summary.csv,prob_funding_gap,decimal rate / probability,float64,prob funding gap,calculated output
+mc_summary.csv,prob_external_gap,decimal rate / probability,float64,prob external gap,calculated output
+mc_summary.csv,prob_reserve_depletion,decimal rate / probability,float64,prob reserve depletion,calculated output
+mc_summary.csv,prob_stable_y20,decimal rate / probability,int64,prob stable y20,calculated output
+mc_summary.csv,prob_debt_above_100_y5,decimal rate / probability,float64,prob debt above 100 y5,calculated output
+mc_summary.csv,debt_gdp_y5_p95,decimal rate / probability,float64,debt gdp y5 p95,calculated output
+mc_summary.csv,debt_gdp_y5_es95,decimal rate / probability,float64,debt gdp y5 es95,calculated output
+mc_summary.csv,debt_gdp_y5_median,decimal rate / probability,float64,debt gdp y5 median,calculated output
+opening_states.csv,economy_id,identifier,object,economy id,synthetic input
+opening_states.csv,gdp,LCU bn,float64,gdp,synthetic input
+opening_states.csv,real_gdp,LCU bn,float64,real gdp,synthetic input
+opening_states.csv,dom_debt,LCU bn,float64,dom debt,synthetic input
+opening_states.csv,fx_debt,LCU bn,float64,fx debt,synthetic input
+opening_states.csv,fx,LCU per RCU,float64,fx,synthetic input
+opening_states.csv,reserves,RCU bn,float64,reserves,synthetic input
+opening_states.csv,liquid,LCU bn,float64,liquid,synthetic input
+opening_states.csv,dom_cost,decimal rate / ratio,float64,dom cost,synthetic input
+opening_states.csv,fx_cost,decimal rate / ratio,float64,fx cost,synthetic input
+opening_states.csv,output_gap,decimal rate / ratio,float64,output gap,synthetic input
+opening_states.csv,unemployment,decimal rate / ratio,float64,unemployment,synthetic input
+optimization_best.csv,economy_id,identifier,object,economy id,calculated output
+optimization_best.csv,optimization,text / category,object,optimization,calculated output
+optimization_best.csv,status,text / category,object,status,calculated output
+optimization_best.csv,tenor,years,float64,tenor,calculated output
+optimization_best.csv,new_fx_share,decimal rate / ratio,float64,new fx share,calculated output
+optimization_best.csv,floating_share,decimal rate / ratio,float64,floating share,calculated output
+optimization_best.csv,mean_interest_gdp,decimal rate / ratio,float64,mean interest gdp,calculated output
+optimization_best.csv,peak_gfn_gdp,decimal rate / ratio,float64,peak gfn gdp,calculated output
+optimization_best.csv,terminal_fx_share,decimal rate / ratio,float64,terminal fx share,calculated output
+optimization_best.csv,stress_gap_gdp,decimal rate / ratio,float64,stress gap gdp,calculated output
+optimization_best.csv,objective,dimensionless objective (see methodology),float64,objective,calculated output
+optimization_best.csv,feasible,0/1 Boolean,float64,feasible,calculated output
+optimization_best.csv,tax_adjust,decimal rate / ratio,float64,tax adjust,calculated output
+optimization_best.csv,spend_adjust,decimal rate / ratio,float64,spend adjust,calculated output
+optimization_best.csv,total_adjust,decimal rate / ratio,float64,total adjust,calculated output
+optimization_best.csv,terminal_debt_gdp,decimal rate / ratio,float64,terminal debt gdp,calculated output
+optimization_best.csv,terminal_growth,decimal rate / ratio,float64,terminal growth,calculated output
+optimization_best.csv,stable,0/1 Boolean,float64,stable,calculated output
+scenarios.csv,scenario_id,identifier,object,scenario id,synthetic input
+scenarios.csv,scenario,text / category,object,scenario,synthetic input
+scenarios.csv,growth_shock,decimal rate / ratio,float64,growth shock,synthetic input
+scenarios.csv,inflation_shock,decimal rate / ratio,float64,inflation shock,synthetic input
+scenarios.csv,rate_shock,decimal rate / ratio,float64,rate shock,synthetic input
+scenarios.csv,fx_shock,decimal rate / ratio,float64,fx shock,synthetic input
+scenarios.csv,commodity_shock,decimal rate / ratio,float64,commodity shock,synthetic input
+scenarios.csv,revenue_shock,decimal rate / ratio,float64,revenue shock,synthetic input
+scenarios.csv,spend_shock,decimal rate / ratio,float64,spend shock,synthetic input
+scenarios.csv,capital_flow_shock,decimal rate / ratio,float64,capital flow shock,synthetic input
+scenarios.csv,market_loss,decimal rate / ratio,float64,market loss,synthetic input
+scenarios.csv,crystal_fraction,decimal rate / ratio,float64,crystal fraction,synthetic input
+scenarios.csv,tax_adjust,decimal rate / ratio,float64,tax adjust,synthetic input
+scenarios.csv,spend_adjust,decimal rate / ratio,float64,spend adjust,synthetic input
+scenarios.csv,slope_shock,decimal rate / ratio,float64,slope shock,synthetic input
+stress_annual.csv,economy_id,identifier,object,economy id,calculated output
+stress_annual.csv,scenario_id,identifier,object,scenario id,calculated output
+stress_annual.csv,year,calendar year,int64,year,calculated output
+stress_annual.csv,gdp,LCU bn,float64,gdp,calculated output
+stress_annual.csv,real_gdp,LCU bn,float64,real gdp,calculated output
+stress_annual.csv,real_growth,decimal rate / ratio,float64,real growth,calculated output
+stress_annual.csv,inflation,decimal rate / ratio,float64,inflation,calculated output
+stress_annual.csv,nominal_growth,decimal rate / ratio,float64,nominal growth,calculated output
+stress_annual.csv,output_gap,decimal rate / ratio,float64,output gap,calculated output
+stress_annual.csv,unemployment,decimal rate / ratio,float64,unemployment,calculated output
+stress_annual.csv,policy_rate,decimal rate / ratio,float64,policy rate,calculated output
+stress_annual.csv,fx,LCU per RCU,float64,fx,calculated output
+stress_annual.csv,fx_depreciation,decimal rate / ratio,float64,fx depreciation,calculated output
+stress_annual.csv,revenue,LCU bn,float64,revenue,calculated output
+stress_annual.csv,direct_tax,LCU bn,float64,direct tax,calculated output
+stress_annual.csv,indirect_tax,LCU bn,float64,indirect tax,calculated output
+stress_annual.csv,non_tax,LCU bn,float64,non tax,calculated output
+stress_annual.csv,primary_spend,LCU bn,float64,primary spend,calculated output
+stress_annual.csv,subsidies,LCU bn,float64,subsidies,calculated output
+stress_annual.csv,social,LCU bn,float64,social,calculated output
+stress_annual.csv,infrastructure,LCU bn,float64,infrastructure,calculated output
+stress_annual.csv,defence,LCU bn,float64,defence,calculated output
+stress_annual.csv,health,LCU bn,float64,health,calculated output
+stress_annual.csv,education,LCU bn,float64,education,calculated output
+stress_annual.csv,other_spend,LCU bn,float64,other spend,calculated output
+stress_annual.csv,primary_balance,LCU bn,float64,primary balance,calculated output
+stress_annual.csv,primary_balance_gdp,decimal rate / ratio,float64,primary balance gdp,calculated output
+stress_annual.csv,cyclically_adjusted_pb,decimal rate / ratio,float64,cyclically adjusted pb,calculated output
+stress_annual.csv,open_dom,LCU bn,float64,open dom,calculated output
+stress_annual.csv,open_fx,LCU bn,float64,open fx,calculated output
+stress_annual.csv,fx_revaluation,LCU bn,float64,fx revaluation,calculated output
+stress_annual.csv,dom_cost,decimal rate / ratio,float64,dom cost,calculated output
+stress_annual.csv,fx_cost,decimal rate / ratio,float64,fx cost,calculated output
+stress_annual.csv,market_dom_rate,decimal rate / ratio,float64,market dom rate,calculated output
+stress_annual.csv,market_fx_rate,decimal rate / ratio,float64,market fx rate,calculated output
+stress_annual.csv,interest,LCU bn,float64,interest,calculated output
+stress_annual.csv,overall_deficit,LCU bn,float64,overall deficit,calculated output
+stress_annual.csv,deficit_gdp,decimal rate / ratio,float64,deficit gdp,calculated output
+stress_annual.csv,crystallised,LCU bn,int64,crystallised,calculated output
+stress_annual.csv,other_sfa,LCU bn,float64,other sfa,calculated output
+stress_annual.csv,cash_sfa,LCU bn,float64,cash sfa,calculated output
+stress_annual.csv,dom_maturity,LCU bn,float64,dom maturity,calculated output
+stress_annual.csv,fx_maturity,LCU bn,float64,fx maturity,calculated output
+stress_annual.csv,maturity,LCU bn,float64,maturity,calculated output
+stress_annual.csv,gfn,LCU bn,float64,gfn,calculated output
+stress_annual.csv,gfn_gdp,decimal rate / ratio,float64,gfn gdp,calculated output
+stress_annual.csv,market_funding,LCU bn,float64,market funding,calculated output
+stress_annual.csv,funding_gap,LCU bn,int64,funding gap,calculated output
+stress_annual.csv,new_dom,LCU bn,float64,new dom,calculated output
+stress_annual.csv,new_fx,LCU bn,float64,new fx,calculated output
+stress_annual.csv,surplus_cash,LCU bn,int64,surplus cash,calculated output
+stress_annual.csv,dom_debt,LCU bn,float64,dom debt,calculated output
+stress_annual.csv,fx_debt,LCU bn,float64,fx debt,calculated output
+stress_annual.csv,gross_debt,LCU bn,float64,gross debt,calculated output
+stress_annual.csv,liquid,LCU bn,int64,liquid,calculated output
+stress_annual.csv,net_debt,LCU bn,float64,net debt,calculated output
+stress_annual.csv,debt_gdp,decimal rate / ratio,float64,debt gdp,calculated output
+stress_annual.csv,net_debt_gdp,decimal rate / ratio,float64,net debt gdp,calculated output
+stress_annual.csv,interest_revenue,decimal rate / ratio,float64,interest revenue,calculated output
+stress_annual.csv,interest_growth_diff,decimal rate / ratio,float64,interest growth diff,calculated output
+stress_annual.csv,stabilising_pb_gdp,decimal rate / ratio,float64,stabilising pb gdp,calculated output
+stress_annual.csv,primary_adjustment_gap,decimal rate / ratio,float64,primary adjustment gap,calculated output
+stress_annual.csv,ca,LCU bn,float64,ca,calculated output
+stress_annual.csv,ca_gdp,decimal rate / ratio,float64,ca gdp,calculated output
+stress_annual.csv,imports,LCU bn,float64,imports,calculated output
+stress_annual.csv,private_capital_rcu,RCU bn,float64,private capital rcu,calculated output
+stress_annual.csv,gov_financial_flow_rcu,RCU bn,float64,gov financial flow rcu,calculated output
+stress_annual.csv,reserves,RCU bn,float64,reserves,calculated output
+stress_annual.csv,reserve_open,RCU bn,float64,reserve open,calculated output
+stress_annual.csv,external_gap_rcu,RCU bn,int64,external gap rcu,calculated output
+stress_annual.csv,external_debt_rcu,RCU bn,float64,external debt rcu,calculated output
+stress_annual.csv,short_external_rcu,RCU bn,float64,short external rcu,calculated output
+stress_annual.csv,reserve_to_short_debt,multiple,float64,reserve to short debt,calculated output
+stress_annual.csv,import_months,months,float64,import months,calculated output
+stress_annual.csv,debt_score,0–1 component; risk_score 0–100,float64,debt score,calculated output
+stress_annual.csv,afford_score,0–1 component; risk_score 0–100,float64,afford score,calculated output
+stress_annual.csv,refi_score,0–1 component; risk_score 0–100,float64,refi score,calculated output
+stress_annual.csv,liquidity_score,0–1 component; risk_score 0–100,int64,liquidity score,calculated output
+stress_annual.csv,macro_score,0–1 component; risk_score 0–100,int64,macro score,calculated output
+stress_annual.csv,contingent_score,0–1 component; risk_score 0–100,float64,contingent score,calculated output
+stress_annual.csv,risk_score,0–100,float64,risk score,calculated output
+stress_annual.csv,stock_flow_residual,LCU bn,float64,stock flow residual,calculated output
+stress_annual.csv,financing_residual,LCU bn,int64,financing residual,calculated output
+stress_annual.csv,bop_residual,RCU bn,int64,bop residual,calculated output
+stress_summary.csv,economy_id,identifier,object,economy id,calculated output
+stress_summary.csv,scenario_id,identifier,object,scenario id,calculated output
+stress_summary.csv,debt_gdp_y1,decimal rate / ratio,float64,debt gdp y1,calculated output
+stress_summary.csv,debt_gdp_y5,decimal rate / ratio,float64,debt gdp y5,calculated output
+stress_summary.csv,debt_gdp_y20,decimal rate / ratio,float64,debt gdp y20,calculated output
+stress_summary.csv,deficit_gdp_y5,decimal rate / ratio,float64,deficit gdp y5,calculated output
+stress_summary.csv,peak_gfn_gdp,decimal rate / ratio,float64,peak gfn gdp,calculated output
+stress_summary.csv,peak_debt_gdp,decimal rate / ratio,float64,peak debt gdp,calculated output
+stress_summary.csv,min_import_months,months,float64,min import months,calculated output
+stress_summary.csv,total_funding_gap,LCU bn,int64,total funding gap,calculated output
+stress_summary.csv,total_external_gap_rcu,RCU bn,int64,total external gap rcu,calculated output
+stress_summary.csv,interest_y5,LCU bn,float64,interest y5,calculated output
+stress_summary.csv,debt_service_y5,LCU bn,float64,debt service y5,calculated output
+stress_summary.csv,risk_score_y5,0–100,float64,risk score y5,calculated output
+stress_summary.csv,reserve_y5,RCU bn,float64,reserve y5,calculated output
+stress_summary.csv,stabilising_pb_y5,LCU bn unless described in methodology,float64,stabilising pb y5,calculated output
+yield_curves.csv,economy_id,identifier,object,economy id,calculated output
+yield_curves.csv,denomination,text / category,object,denomination,calculated output
+yield_curves.csv,scenario,text / category,object,scenario,calculated output
+yield_curves.csv,tenor,years,float64,tenor,calculated output
+yield_curves.csv,zero_rate,decimal rate / ratio,float64,zero rate,calculated output
+yield_curves.csv,credit_spread,decimal rate / ratio,float64,credit spread,calculated output
+yield_curves.csv,sovereign_yield,decimal rate / ratio,float64,sovereign yield,calculated output
+validation_cases.csv,case_id,identifier,object,case id,calculated output
+validation_cases.csv,group,text / category,object,group,calculated output
+validation_cases.csv,description,text / category,object,description,calculated output
+validation_cases.csv,expected,case-specific unit,float64,expected,calculated output
+validation_cases.csv,actual,case-specific unit,float64,actual,calculated output
+validation_cases.csv,tolerance,case-specific unit,float64,tolerance,calculated output
+validation_cases.csv,status,text / category,object,status,calculated output

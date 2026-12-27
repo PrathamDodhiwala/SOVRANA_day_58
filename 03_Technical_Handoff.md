@@ -1,0 +1,16 @@
+# Technical handoff
+## Pipeline
+1. Load economy_inputs, opening_states, scenarios; join on economy_id. Validate numeric shares [0,1], positive GDP/FX/tenors. Scenario ID S00 base; S41 combined severe.
+2. Load bond universe; denomination LCU vs RCU; reconcile face_lcu to opening domestic+FX debt. Use curve parameters, not real feeds. Portfolio inputs already embedded into economy_inputs after initial generation.
+3. For each scenario, copy opening state. Iterate t=1..20; macro → fiscal revenue/spend → FX valuation → effective interest → PB/deficit/SFA → maturity/GFN/gap → financing → debt/net debt → BOP/reserves → scores. Use equations in methodology and function step() in model.py as executable reference. Never overwrite original input dictionaries.
+4. Return a row per economy/scenario/year, including residuals. Group to stress_summary. Base projection is S00 subset. Distinguish funding gap as notional backstop/arrears and external gap as unfunded residual.
+5. Bond pricing price() and ns() use annual effective convention, static curve and portfolio basis. Scenario bond repricing is an independent curve shock experiment (not a full DSA projection).
+6. Optimisation: enumerate documented candidate grids, run five years, compute objective and filters; sort ascending objective, no candidate -> INFEASIBLE. Do not silently replace failed constraints.
+7. Monte Carlo: reproduce documented RNG and Cholesky, vectorize inputs, execute same step() on all arrays, compute path statistics and fans; use same seed. Expose assumptions and cache by hash.
+8. Prepare workbook with workbook_specs.py; live Excel calculations accept economy/scenario integer index. All other snapshots have source CSV. Do not treat snapshots as automatically recalculated by Excel.
+## Interface contracts
+Inputs: economy inputs keyed economy_id, scenario assumptions keyed scenario_id, opening balances keyed economy_id, bond instruments bond_id, curve parameters economy_id+denomination. Outputs: yearly forecast key economy_id+scenario_id+year; history key economy_id+year; stress summary economy_id+scenario_id; curve economy_id+denomination+scenario+tenor; bond repricing bond_id+scenario; MC path path_id, fan economy_id+year+metric. Currency codes and units defined in README and dictionary. CSV uses decimal numeric percentages, not display strings. For failed/infeasible optimisation blank fields = unavailable.
+## Numerical contracts
+Floating-point precision; absolute validation tolerances 1e-6 on annual cash/stock bridges, 1e-7 on bond prices, 1e-5 sampled MC reconciliations; fraction values [0,1] where specified, bounded scenario shocks. CSV serialized to 12 significant digits. Avoid rounding before computation. For user overrides reject missing/unbounded inputs; validate covariance positive-definiteness. Excel selector range validation should be implemented in UI and invalid choices should display error rather than assume a country. Plot reserve coverage and risk scores separately from monetary amounts.
+## Development boundaries
+Education only. No real ratings, debt restructuring advice, actual forecasts, market pricing or IMF assessment. No new annual stochastic innovations, exact security-level debt roll, full general government consolidated accounting or contract-specific contingent loss. See methodology for timing and limitations.

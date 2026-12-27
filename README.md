@@ -1,4 +1,15 @@
 # SOVRANA | Day 58/60
+
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+![Screenshot 1](media/screenshot-1.png)
+![Screenshot 2](media/screenshot-2.png)
+![Screenshot 3](media/screenshot-3.png)
+![Screenshot 4](media/screenshot-4.png)
+![Screenshot 5](media/screenshot-5.png)
+![Screenshot 6](media/screenshot-6.png)
+
 **Sovereign Debt, Fiscal Sustainability & Macro-Financial Risk Intelligence**
 
 This is an entirely synthetic, educational research system. No actual country, treasury, bond, currency, credit rating, market data, forecast or investment recommendation is represented.
